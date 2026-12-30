@@ -17,6 +17,7 @@ public sealed class VitalReadMod : IMod
     public void Initialize(ModContext context)
     {
         AddTranslations(context);
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         context.AddSystem("vitals", _ => Running = new VitalSystem(Settings, context.Population), SystemAnchor.End);
         PortraitBadges.Install(context);

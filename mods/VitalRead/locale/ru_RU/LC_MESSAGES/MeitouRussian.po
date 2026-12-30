@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+
+
+
+msgid "Vital Read: log selected members"
+msgstr "Оригинальное название: Log Selected Members"
+
+msgid "Vital Read: log member states"
+msgstr "Vital Read: Государства-члены"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable Vital Read runtime probes and overlays"
+msgstr "Включите Vital Read во время выполнения зондов и наложений"
+
+msgid "Show icons"
+msgstr "Показывать значки"
+
+msgid "Show portrait state icon overlays"
+msgstr "Показать портрет государственной иконы накладки"
+
+msgid "Show text"
+msgstr "Показать текст"
+
+msgid "Show portrait state text badges"
+msgstr "Нагрудные знаки с портретом"
+
+msgid "Icon size"
+msgstr "Размер значков"
+
+msgid "Set portrait state icon display size in pixels (0 keeps automatic sizing)"
+msgstr "Установите размер изображения иконки состояния портрета в пикселях (0 сохраняет автоматический размер)"
+
+msgid "Text size"
+msgstr "Размер текста"
+
+msgid "Set portrait state text badge font height"
+msgstr "Настройка портрета состояние текстовый значок высота шрифта"
+
+msgid "Icon corner"
+msgstr "Иконный уголок"
+
+msgid "Set portrait icon corner"
+msgstr "Угол портретной иконы"
+
+msgid "Text corner"
+msgstr "Текстовый уголок"
+
+msgid "Set portrait text corner"
+msgstr "Угловой портретный текст"
+
+msgid "Overlay X margin"
+msgstr "Наложение X маржи"
+
+msgid "Set horizontal edge margin for portrait icons and text; positive moves inward, negative moves outward"
+msgstr "Установите горизонтальный край для иконок портрета и текста; положительные движения внутрь, отрицательные движения наружу."
+
+msgid "Overlay Y margin"
+msgstr "Наложение Y маржи"
+
+msgid "Set vertical edge margin for portrait icons and text; positive moves inward, negative moves outward"
+msgstr "Установите вертикальный край для иконок портрета и текста; положительные движения внутрь, отрицательные движения наружу."
+
+msgid "Coloured text"
+msgstr "Цветной текст"
+
+msgid "Tints each text badge by its state (Meitou's; the original's text is plain)."
+msgstr "Оттенки каждого текстового значка по его состоянию (Meitou's; текст оригинала прост)."
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Enable general Vital Read debug logs"
+msgstr "Включите общие журналы отладки Vital Read"
+
+msgid "Top left"
+msgstr "Верхний слева"
+
+msgid "Top right"
+msgstr "Верхний правый"
+
+msgid "Bottom left"
+msgstr "Внизу слева"
+
+msgid "Bottom right"
+msgstr "Внизу справа"
